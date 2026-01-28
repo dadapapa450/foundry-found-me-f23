@@ -64,3 +64,14 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+# About
+this is a crowd sourcing app ! 
+
+
+# Getting started
+## Requirements
+## Quickstart 
+
+
+
+
